@@ -1,0 +1,24 @@
+== EVIDENCIA alumno=E008 hora=2026-11-25T18:41:30Z origen=t6/C14_observar
+== EVIDENCIA contenedor=dab9dff19b0c dbid=1509902213 arranque=2026-11-25T17:43:45 scn=13478914
+
+SYS@FREE> ALTER SESSION SET CONTAINER = FREEPDB1;
+
+Session altered.
+
+SYS@FREE> SET ECHO OFF SERVEROUTPUT ON
+DECLARE
+*
+ERROR at line 1:
+ORA-01418: specified index does not exist
+ORA-06512: at line 8
+Help: https://docs.oracle.com/error-help/db/ora-01418/
+
+no rows selected
+
+== Lo que debes retener ==
+1. INVISIBLE cuesta lo mismo que VISIBLE al escribir: el optimizador no lo usa, pero cada DML lo mantiene (caso C15).
+2. La prueba se hace con optimizer_use_invisible_indexes = TRUE en UNA sesión: nadie más cambia de plan.
+3. Marcha atrás inmediata y sin reconstruir: ALTER INDEX ... INVISIBLE. Borrar es la última decisión.
+4. Orden de columnas: primero las de igualdad (estado, canal) y después la de rango (fecha_pedido).
+5. Variante de examen: un índice que se va a borrar se pone antes INVISIBLE una semana y se vigila DBA_INDEX_USAGE
+(t6 indices PEDIDO). Runbook RB-3.

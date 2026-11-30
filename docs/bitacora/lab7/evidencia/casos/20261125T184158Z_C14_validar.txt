@@ -1,0 +1,14 @@
+== EVIDENCIA alumno=E008 hora=2026-11-25T18:41:59Z origen=t6/C14_validar
+== EVIDENCIA contenedor=dab9dff19b0c dbid=1509902213 arranque=2026-11-25T17:43:45 scn=13479385
+
+SYS@FREE> ALTER SESSION SET CONTAINER = FREEPDB1;
+
+Session altered.
+
+SYS@FREE> SET ECHO OFF FEEDBACK OFF
+
+RESULTADO
+--------------------------------------------------------------------------------------------------------------
+OK    El índice IX_T6_C14_PEND existe, VISIBLE y VALID
+OK    El panel publicado usa el índice nuevo
+FALLO Lecturas lógicas por apertura: 4 frente a 38

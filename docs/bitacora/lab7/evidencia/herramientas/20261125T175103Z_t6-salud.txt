@@ -1,0 +1,40 @@
+== EVIDENCIA alumno=E008 hora=2026-11-25T17:51:03Z origen=t6/salud
+== EVIDENCIA contenedor=dab9dff19b0c dbid=1509902213 arranque=2026-11-25T17:43:45 scn=13465633
+== 1 · Carga frente a capacidad: AAS por minuto (V$CON_SYSMETRIC_HISTORY) y CPU_COUNT ==
+
+MINUT        AAS
+----- ----------
+17:46          0
+17:47          0
+17:49          0
+17:50        .05
+
+SEMAFORO
+----------------------------------------------------------------------------------------------------
+VERDE    AAS máximo 0 con CPU_COUNT 2: hay holgura
+== 2 · En qué se va el tiempo (ASH, muestras de 1 s de sesiones activas de esta PDB) ==
+
+WAIT_CLASS     EVENTO                                     MUESTRAS    PCT
+-------------- ---------------------------------------- ---------- ------
+CPU            ON CPU                                            9  100.0
+== 3 · Quién lo consume: SQL_ID y módulo con más muestras ==
+
+SQL_ID        MODULE           ACTION           MUESTRAS    PCT TEXTO
+------------- ---------------- -------------- ---------- ------ --------------------------------------------
+8f91gw4xw0tkz PERFHUB          get_report_wit          2   22.2 WITH MONITOR_DATA AS ( SELECT * FROM TABLE(G
+                               h_summary
+
+d1dumhajv2rr5 sys$bsg_timeout  Auto Report Ca          1   11.1 SELECT COMPONENT_ID FROM SYS. "_REPORT_COMPO
+                               pture Flush Ac
+                               tion
+
+bj1mt6pa09d3p MMON_SLAVE       AutoTask Dispa          1   11.1  BEGIN    DBMS_SCHEDULER.SET_JOB_ARGUMENT_VA
+                               tcher
+
+9d3ybqf4zxb7z SYS_AUTO_STS_MOD CAPTURE_CURSOR          1   11.1 SELECT * FROM (SELECT sql_id, force_matching
+              ULE              _CACHE
+
+acmvv4fhdc9zh DBMS_SCHEDULER   ORA$_ATSK_AUTO          1   11.1 select obj#,type#,ctime,mtime,stime, status,
+                               STS
+
+-- Siguiente paso: con el SQL_ID de arriba, «t6 plan SQL_ID» (playbook PB-2). Con esperas de una sola clase, PB-1 rama 2.

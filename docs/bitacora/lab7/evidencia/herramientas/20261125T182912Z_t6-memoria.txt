@@ -1,0 +1,56 @@
+== EVIDENCIA alumno=E008 hora=2026-11-25T18:29:12Z origen=t6/memoria
+== EVIDENCIA contenedor=dab9dff19b0c dbid=1509902213 arranque=2026-11-25T17:43:45 scn=13474385
+== 1 · Tamaños actuales ==
+
+NAME                         MB
+-------------------- ----------
+memory_target                 0
+pga_aggregate_target        512
+sga_max_size               1536
+sga_target                 1536
+
+PGA_ASIGNADA_MB
+---------------
+            471
+== 2 · Asesor de la SGA: DB time estimado con otros tamaños ==
+
+    SGA_MB FACTOR ESTD_DB_TIME ESTD_PHYSICAL_READS
+---------- ------ ------------ -------------------
+       768   0.50          743              198192
+      1152   0.75          627               51800
+      1536   1.00          627               51532
+      1920   1.25          627               51532
+      2304   1.50          627               51532
+      2688   1.75          627               51532
+      3072   2.00          627               51532
+== 3 · Asesor de la PGA: acierto de caché y pasadas extra a TEMP con otros tamaños ==
+
+    PGA_MB FACTOR ACIERTO % SOBREASIGNACIONES
+---------- ------ --------- -----------------
+        64   0.13        68                15
+       128   0.25        68                15
+       256   0.50        68                15
+       384   0.75        98                 6
+       512   1.00       100                 0
+       614   1.20       100                 0
+       717   1.40       100                 0
+       819   1.60       100                 0
+       922   1.80       100                 0
+      1024   2.00       100                 0
+      1536   3.00       100                 0
+      2048   4.00       100                 0
+      3072   6.00       100                 0
+      4096   8.00       100                 0
+== 4 · Áreas de trabajo desde el arranque: en memoria (optimal), una pasada y varias ==
+
+NAME                      VALUE
+-------------------- ----------
+workarea executions  ##########
+- optimal
+
+workarea executions  ##########
+- onepass
+
+workarea executions  ##########
+- multipass
+

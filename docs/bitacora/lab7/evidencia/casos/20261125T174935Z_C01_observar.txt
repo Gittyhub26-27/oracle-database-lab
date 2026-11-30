@@ -1,0 +1,20 @@
+== EVIDENCIA alumno=E008 hora=2026-11-25T17:49:36Z origen=t6/C01_observar
+== EVIDENCIA contenedor=dab9dff19b0c dbid=1509902213 arranque=2026-11-25T17:43:45 scn=13465564
+
+SYS@FREE> ALTER SESSION SET CONTAINER = FREEPDB1;
+
+Session altered.
+
+SYS@FREE> SET ECHO OFF
+== Las tres tandas y la ley de Little (throughput × latencia media ≈ sesiones) ==
+  FROM t6.c01_tanda t JOIN t6.app_log l ON l.etq = t.etq
+          *
+ERROR at line 5:
+ORA-00942: table or view "T6"."C01_TANDA" does not exist
+Help: https://docs.oracle.com/error-help/db/ora-00942/
+
+== Lo que debes retener ==
+1. «Va lento» se convierte en números: throughput (llamadas/s) y latencia (p95) desde la telemetría (SLI).
+2. AAS > CPU_COUNT significa cola: el tiempo extra no es trabajo, es espera (resmgr:cpu quantum, ON CPU en cola).
+3. Más sesiones no es más rendimiento cuando el recurso ya está saturado: se dimensiona el pool a la capacidad.
+4. Antes de tocar el SQL se registra la línea base (sql_id, plan_hash, ms y gets por ejecución): t6 base ver
