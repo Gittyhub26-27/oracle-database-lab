@@ -1,0 +1,14 @@
+== EVIDENCIA alumno=E008 hora=2026-11-25T18:39:28Z origen=t6/C07_validar
+== EVIDENCIA contenedor=dab9dff19b0c dbid=1509902213 arranque=2026-11-25T17:43:45 scn=13475810
+
+SYS@FREE> ALTER SESSION SET CONTAINER = FREEPDB1;
+
+Session altered.
+
+SYS@FREE> SET ECHO OFF FEEDBACK OFF
+
+RESULTADO
+--------------------------------------------------------------------------------------------------------------
+OK    V2 usa el índice IX_T6_PED_CP (INDEX RANGE SCAN)
+OK    Lecturas por búsqueda: 23 frente a 5649
+OK    Latencia p95 de la web: 1.7 ms frente a 88.4 ms

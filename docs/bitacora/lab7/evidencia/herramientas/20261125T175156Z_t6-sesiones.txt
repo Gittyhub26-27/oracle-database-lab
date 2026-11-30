@@ -1,0 +1,12 @@
+== EVIDENCIA alumno=E008 hora=2026-11-25T17:51:56Z origen=t6/sesiones
+== EVIDENCIA contenedor=dab9dff19b0c dbid=1509902213 arranque=2026-11-25T17:43:45 scn=13465689
+
+       SID    SERIAL# USERNAME           MODULE         ACTION         SQL_ID        STATUS
+---------- ---------- ------------------ -------------- -------------- ------------- ----------
+BLOQUEADA                                   EVENTO                         SEG_EN_LLAMADA
+------------------------------------------- ------------------------------ --------------
+       181       9567                    sqlplus@dab9df                dmnqn73uncgm1 ACTIVE
+                                         f19b0c (TNS V1
+                                         -V3)
+-                                           ON CPU                                      0
+

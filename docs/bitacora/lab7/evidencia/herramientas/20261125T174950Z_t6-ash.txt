@@ -1,0 +1,42 @@
+== EVIDENCIA alumno=E008 hora=2026-11-25T17:49:50Z origen=t6/ash
+== EVIDENCIA contenedor=dab9dff19b0c dbid=1509902213 arranque=2026-11-25T17:43:45 scn=13465596
+== 1 · Minuto a minuto: sesiones activas medias (muestras / 60) ==
+
+MINUT        AAS     EN_CPU  ESPERANDO
+----- ---------- ---------- ----------
+17:44        .15          6          3
+17:45        .02          1          0
+17:49        .15          9          0
+== 2 · Por SQL_ID, módulo y evento ==
+
+SQL_ID        MODULE           ACTION         EVENTO                               MUESTRAS
+------------- ---------------- -------------- ---------------------------------- ----------
+8f91gw4xw0tkz PERFHUB          get_report_wit ON CPU                                      2
+                               h_summary
+
+              sqlplus@dab9dff1                ON CPU                                      2
+              9b0c (TNS V1-V3)
+
+1tnktn896mntk PERFHUB          get_report_wit ON CPU                                      1
+                               h_summary
+
+b7wvutrbhf7jg SYS_AUTO_STS_MOD CAPTURE_CURSOR ON CPU                                      1
+              ULE              _CACHE
+
+9d3ybqf4zxb7z SYS_AUTO_STS_MOD CAPTURE_CURSOR ON CPU                                      1
+              ULE              _CACHE
+
+acmvv4fhdc9zh DBMS_SCHEDULER   ORA$_ATSK_AUTO ON CPU                                      1
+                               STS
+
+dbvj6jc977hqh DBMS_SCHEDULER   ORA$_ATSK_IVFI ON CPU                                      1
+                               BGGENT
+
+bj1mt6pa09d3p MMON_SLAVE       AutoTask Dispa ON CPU                                      1
+                               tcher
+
+== 3 · Sesiones bloqueadas por otra (si las hay) ==
+
+       SID BLOQUEADOR EVENTO                               MUESTRAS
+---------- ---------- ---------------------------------- ----------
+       180        219 latch: shared pool                          1
