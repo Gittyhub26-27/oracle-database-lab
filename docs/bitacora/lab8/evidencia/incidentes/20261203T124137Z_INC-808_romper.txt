@@ -1,0 +1,4 @@
+== EVIDENCIA alumno=E008 hora=2026-12-03T12:41:37Z origen=t8/INC-808_romper
+== EVIDENCIA contenedor=dab9dff19b0c dbid=1509902213 arranque=2026-12-03T12:22:57 scn=17530037
+== INC-808 · romper · alumno E008 · semilla 8
+Roto: SELECT COUNT(*) FROM u8.v_campana devuelve 0.
