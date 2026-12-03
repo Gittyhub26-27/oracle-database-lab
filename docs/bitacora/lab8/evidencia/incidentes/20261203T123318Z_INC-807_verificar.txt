@@ -1,0 +1,6 @@
+== EVIDENCIA alumno=E008 hora=2026-12-03T12:33:19Z origen=t8/INC-807_verificar
+== EVIDENCIA contenedor=dab9dff19b0c dbid=1509902213 arranque=2026-12-03T12:22:57 scn=17526611
+== INC-807 · verificar · alumno E008 · semilla 8
+OK    Incidente INC-807 roto para E008 (semilla 8) el 2026-12-03 12:26 · ESTADO a VARCHAR2(15)
+FALLO PAGO_PENDIENTE.ESTADO ampliada a VARCHAR2(15): hay '10', se esperaba '15'
+FALLO sesiones con PAGO_PENDIENTE bloqueada: hay '1', se esperaba '0'

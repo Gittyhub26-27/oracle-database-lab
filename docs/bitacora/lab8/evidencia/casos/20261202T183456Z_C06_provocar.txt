@@ -1,0 +1,10 @@
+== EVIDENCIA alumno=E008 hora=2026-12-02T18:34:57Z origen=t8/C06_provocar
+== EVIDENCIA contenedor=dab9dff19b0c dbid=1509902213 arranque=2026-12-02T17:42:36 scn=15517931
+
+==================== C06 · provocar · un undo pequeño y fijo ====================
+  1.6  DBA | SQL> SELECT tablespace_name, ROUND(bytes / 1048576) AS mb, autoextensible FROM dba_data_files WHERE tablespace_name = 'UNDO_L8';
+  1.6  DBA | TABLESPACE_N         MB AUT
+  1.7  DBA | ------------ ---------- ---
+  1.7  DBA | UNDO_L8              10 NO
+  1.7  DBA | 1 row selected.
+  1.7       -- Siguiente fase: caso8 C06 entender
